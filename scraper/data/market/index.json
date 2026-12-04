@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T14:01:11.087Z",
+  "updatedAt": "2026-12-04T16:01:44.640Z",
   "files": [
     {
       "file": "nettiauto-bmw-320.json",
@@ -21,8 +21,8 @@
         "model": "is"
       },
       "listings": 123,
-      "updatedAt": "2026-12-04T14:01:11.087Z",
-      "completeAt": "2026-12-04T14:01:11.087Z"
+      "updatedAt": "2026-12-04T16:01:44.640Z",
+      "completeAt": "2026-12-04T16:01:44.640Z"
     },
     {
       "file": "nettiauto-polestar-2.json",
