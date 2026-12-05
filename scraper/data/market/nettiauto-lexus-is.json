@@ -2,8 +2,8 @@
   "version": 1,
   "source": "nettiauto",
   "search": {"make":"lexus","model":"is"},
-  "updatedAt": "2026-12-05T14:01:18.672Z",
-  "completeAt": "2026-12-05T14:01:18.672Z",
+  "updatedAt": "2026-12-05T16:01:31.285Z",
+  "completeAt": "2026-12-05T16:01:31.285Z",
   "listings": {
     "15421459": {"title":"3,5, 350 | 3.5L V6 | 318HP | ENKEI 19'' | ALUSTASARJA | RAHOITUS","year":2005,"mileage":129000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"BM Myynti","vin":"1cb406d8924ca740","first":"2026-10-29","last":"2026-12-02","prices":[["2026-10-29",14890],["2026-11-06",13890]]},
     "15579164": {"title":"2,5, IS 300H EXECUTIVE \"SUOMIAUTO\" Hieno, Täydellinen Lexus huoltokirja","year":2014,"mileage":342000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Auto-Ässä","vin":null,"first":"2026-10-29","last":"2026-12-05","prices":[["2026-10-29",14500]]},
@@ -23,7 +23,7 @@
     "15947659": {"title":"2,5, 300h F Sport","year":2013,"mileage":271000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"AC Auto-Center, Raisio, Toyota & Lexus","vin":"32a05ebf3e5ea869","first":"2026-10-29","last":"2026-12-05","prices":[["2026-10-29",17790]]},
     "15949062": {"title":"2,2, 220d Sport Package","year":2008,"mileage":311000,"fuel":"Diesel","drive":"Takaveto","battery":null,"seller":"Private seller","vin":null,"first":"2026-11-24","last":"2026-12-05","prices":[["2026-11-24",5200],["2026-11-29",4670]]},
     "15954238": {"title":"2,5, Syystarjous! XE30 Look / P.tutkat / Nahkaratti / Keyless-Go / Cruise / Autom.Ilm / Metalliväri","year":2007,"mileage":238000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Koiviston Autotalo Oy","vin":"e723d3b31df7b501","first":"2026-10-29","last":"2026-11-27","prices":[["2026-10-29",9930]]},
-    "15954797": {"title":"2,5, 250 A F-Sport","year":2011,"mileage":319000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":null,"first":"2026-10-29","last":"2026-12-05","prices":[["2026-10-29",11900],["2026-11-02",11800],["2026-11-05",11000],["2026-11-12",10800],["2026-11-19",10700],["2026-11-23",10600],["2026-11-26",10500]]},
+    "15954797": {"title":"2,5, 250 A F-Sport","year":2011,"mileage":319000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":null,"first":"2026-10-29","last":"2026-12-05","prices":[["2026-10-29",11900],["2026-11-02",11800],["2026-11-05",11000],["2026-11-12",10800],["2026-11-19",10700],["2026-11-23",10600],["2026-11-26",10500],["2026-12-05",10400]]},
     "15964977": {"title":"2,5, 300h Hybrid A Comfort","year":2017,"mileage":117000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Bilar99 - Lempäälä","vin":"4c71d38af2521669","first":"2026-10-29","last":"2026-12-05","prices":[["2026-10-29",24090],["2026-11-05",23440],["2026-11-12",23390],["2026-11-24",22740],["2026-12-01",22440]]},
     "15969536": {"title":"3,5","year":2006,"mileage":129000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":null,"first":"2026-10-31","last":"2026-11-28","prices":[["2026-10-31",13000]]},
     "15971094": {"title":"2,5, 300h Luxury / Suomi-auto / Xenon / Nahat / Sähköpenkit / Peruutuskamera / Navi / Vakionopeudensäädin","year":2016,"mileage":122000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Wetteri Airport","vin":"9e79ace28cb3e55d","first":"2026-10-29","last":"2026-11-27","prices":[["2026-10-29",21900],["2026-11-03",21800]]},
@@ -128,6 +128,7 @@
     "16135140": {"title":"2,5, 300h F Sport","year":2013,"mileage":287000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Private seller","vin":null,"first":"2026-12-03","last":"2026-12-05","prices":[["2026-12-03",16000]]},
     "16136268": {"title":"2,5, is 300 hybrid","year":2016,"mileage":109000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Auto Jomari","vin":"1a6ddf6a8b51d512","first":"2026-12-03","last":"2026-12-05","prices":[["2026-12-03",16800]]},
     "16137437": {"title":"2,5, Luxury Package","year":2008,"mileage":121000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Kamux Lahti","vin":"e01a77f5e1f9d7cf","first":"2026-12-04","last":"2026-12-05","prices":[["2026-12-04",10900]]},
-    "16138388": {"title":"2,5, 250 Luxury ** Muistipenkit / KeylessGo / Tutkat / Ilmastoidut etuistuimet / Bi-Xenon **","year":2007,"mileage":186000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Saka Finland Oy Espoo Niittykumpu","vin":"c803003dff8f9fad","first":"2026-12-05","last":"2026-12-05","prices":[["2026-12-05",10900]]}
+    "16138388": {"title":"2,5, 250 Luxury ** Muistipenkit / KeylessGo / Tutkat / Ilmastoidut etuistuimet / Bi-Xenon **","year":2007,"mileage":186000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Saka Finland Oy Espoo Niittykumpu","vin":"c803003dff8f9fad","first":"2026-12-05","last":"2026-12-05","prices":[["2026-12-05",10900]]},
+    "16139034": {"title":"2,5, Is250","year":2010,"mileage":268000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":"e3a35d073b312e38","first":"2026-12-05","last":"2026-12-05","prices":[["2026-12-05",8800]]}
   }
 }
