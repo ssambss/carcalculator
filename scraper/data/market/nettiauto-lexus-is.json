@@ -2,8 +2,8 @@
   "version": 1,
   "source": "nettiauto",
   "search": {"make":"lexus","model":"is"},
-  "updatedAt": "2026-12-09T08:01:19.947Z",
-  "completeAt": "2026-12-09T08:01:19.947Z",
+  "updatedAt": "2026-12-09T10:01:20.472Z",
+  "completeAt": "2026-12-09T10:01:20.472Z",
   "listings": {
     "15421459": {"title":"3,5, 350 | 3.5L V6 | 318HP | ENKEI 19'' | ALUSTASARJA | RAHOITUS","year":2005,"mileage":129000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"BM Myynti","vin":"1cb406d8924ca740","first":"2026-10-29","last":"2026-12-02","prices":[["2026-10-29",14890],["2026-11-06",13890]]},
     "15579164": {"title":"2,5, IS 300H EXECUTIVE \"SUOMIAUTO\" Hieno, Täydellinen Lexus huoltokirja","year":2014,"mileage":342000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Auto-Ässä","vin":null,"first":"2026-10-29","last":"2026-12-09","prices":[["2026-10-29",14500]]},
@@ -134,6 +134,7 @@
     "16139891": {"title":"2,2","year":2006,"mileage":543000,"fuel":"Diesel","drive":"Takaveto","battery":null,"seller":"Private seller","vin":"b98bf37184883292","first":"2026-12-06","last":"2026-12-09","prices":[["2026-12-06",1200],["2026-12-08",1000]]},
     "16143068": {"title":"2,5, 300h Executive","year":2015,"mileage":150000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Novoset Oy","vin":"b41c68c163f3fc90","first":"2026-12-08","last":"2026-12-09","prices":[["2026-12-08",19970]]},
     "16143470": {"title":"2,0, 200","year":2003,"mileage":245000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":"a5cb1bd0cb56f0e7","first":"2026-12-08","last":"2026-12-09","prices":[["2026-12-08",6370]]},
-    "16143547": {"title":"2,5","year":2006,"mileage":223000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":"471598c7cbab98eb","first":"2026-12-09","last":"2026-12-09","prices":[["2026-12-09",9000]]}
+    "16143547": {"title":"2,5","year":2006,"mileage":223000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":"471598c7cbab98eb","first":"2026-12-09","last":"2026-12-09","prices":[["2026-12-09",9000]]},
+    "16143866": {"title":"2,5, 300h F Sport","year":2016,"mileage":66000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Bilar99 - Tampere","vin":"e5bfde1bdacd727b","first":"2026-12-09","last":"2026-12-09","prices":[["2026-12-09",29800]]}
   }
 }
