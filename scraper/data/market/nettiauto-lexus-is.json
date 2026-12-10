@@ -2,8 +2,8 @@
   "version": 1,
   "source": "nettiauto",
   "search": {"make":"lexus","model":"is"},
-  "updatedAt": "2026-12-10T12:01:25.465Z",
-  "completeAt": "2026-12-10T12:01:25.465Z",
+  "updatedAt": "2026-12-10T14:01:24.617Z",
+  "completeAt": "2026-12-10T14:01:24.617Z",
   "listings": {
     "15421459": {"title":"3,5, 350 | 3.5L V6 | 318HP | ENKEI 19'' | ALUSTASARJA | RAHOITUS","year":2005,"mileage":129000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"BM Myynti","vin":"1cb406d8924ca740","first":"2026-10-29","last":"2026-12-02","prices":[["2026-10-29",14890],["2026-11-06",13890]]},
     "15579164": {"title":"2,5, IS 300H EXECUTIVE \"SUOMIAUTO\" Hieno, Täydellinen Lexus huoltokirja","year":2014,"mileage":342000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Auto-Ässä","vin":null,"first":"2026-10-29","last":"2026-12-10","prices":[["2026-10-29",14500]]},
@@ -137,6 +137,7 @@
     "16143547": {"title":"2,5","year":2006,"mileage":223000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":"471598c7cbab98eb","first":"2026-12-09","last":"2026-12-10","prices":[["2026-12-09",9000]]},
     "16143866": {"title":"2,5, 300h F Sport","year":2016,"mileage":66000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Bilar99 - Tampere","vin":"e5bfde1bdacd727b","first":"2026-12-09","last":"2026-12-10","prices":[["2026-12-09",29800]]},
     "16143980": {"title":"2,5, 300h Comfort","year":2013,"mileage":231000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Rinta-Joupin Autoliike, Pori","vin":"04be667a85f24b45","first":"2026-12-09","last":"2026-12-10","prices":[["2026-12-09",15980]]},
-    "16144565": {"title":"2,5, 300h Executive","year":2014,"mileage":220000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"LänsiAuto Helsinki","vin":"fd3739aed7f91907","first":"2026-12-09","last":"2026-12-10","prices":[["2026-12-09",17999]]}
+    "16144565": {"title":"2,5, 300h Executive","year":2014,"mileage":220000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"LänsiAuto Helsinki","vin":"fd3739aed7f91907","first":"2026-12-09","last":"2026-12-10","prices":[["2026-12-09",17999]]},
+    "16146217": {"title":"3,5, 350, Version L / 310HP / JDM *SIISTIKUNTOINEN IS350 TARJOLLA!*","year":2006,"mileage":163000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Nordic Special Cars","vin":null,"first":"2026-12-10","last":"2026-12-10","prices":[["2026-12-10",12500]]}
   }
 }
