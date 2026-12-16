@@ -2,8 +2,8 @@
   "version": 1,
   "source": "nettiauto",
   "search": {"make":"lexus","model":"is"},
-  "updatedAt": "2026-12-16T14:01:41.201Z",
-  "completeAt": "2026-12-16T14:01:41.201Z",
+  "updatedAt": "2026-12-16T15:26:25.199Z",
+  "completeAt": "2026-12-16T15:26:25.199Z",
   "listings": {
     "15421459": {"title":"3,5, 350 | 3.5L V6 | 318HP | ENKEI 19'' | ALUSTASARJA | RAHOITUS","year":2005,"mileage":129000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"BM Myynti","vin":"1cb406d8924ca740","first":"2026-10-29","last":"2026-12-02","prices":[["2026-10-29",14890],["2026-11-06",13890]]},
     "15579164": {"title":"2,5, IS 300H EXECUTIVE \"SUOMIAUTO\" Hieno, Täydellinen Lexus huoltokirja","year":2014,"mileage":342000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Auto-Ässä","vin":null,"first":"2026-10-29","last":"2026-12-16","prices":[["2026-10-29",14500]]},
@@ -150,7 +150,7 @@
     "16151550": {"title":"2,5, 300h F-Sport","year":2014,"mileage":259000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Bilar99 - Raisio","vin":"1e2925fc450ed950","first":"2026-12-14","last":"2026-12-16","prices":[["2026-12-14",18950]]},
     "16151574": {"title":"2,5, Sport Package","year":2007,"mileage":275000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Rinta-Joupin Autoliike, Vantaa Petikko","vin":"508b2dfa61473d9b","first":"2026-12-14","last":"2026-12-16","prices":[["2026-12-14",5900]]},
     "16153716": {"title":"3,5, 350 ** JDM / GSE21 / Mark Levinson / Ilmastoidut Nahkapenkit Muistilla / Koukku / Apple Carplay / Vakkari / P-kamera **","year":2008,"mileage":128000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Saka Finland Oy Tampere","vin":"954bbf3d3c546f74","first":"2026-12-16","last":"2026-12-16","prices":[["2026-12-16",13900]]},
-    "16153871": {"title":"2,5, 300h Comfort","year":2015,"mileage":185000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Bilar99 - Vantaa, Tuupakka","vin":"3b4765f521d48e62","first":"2026-12-16","last":"2026-12-16","prices":[["2026-12-16",18900]]},
+    "16153871": {"title":"2,5, 300h Comfort","year":2015,"mileage":188000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Bilar99 - Vantaa, Tuupakka","vin":"3b4765f521d48e62","first":"2026-12-16","last":"2026-12-16","prices":[["2026-12-16",18900]]},
     "16154077": {"title":"2,5, 300h Sport","year":2016,"mileage":315000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Kauppatalo J.Inkeröinen Oy","vin":null,"first":"2026-12-16","last":"2026-12-16","prices":[["2026-12-16",13490]]}
   }
 }
