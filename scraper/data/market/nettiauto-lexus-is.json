@@ -2,8 +2,8 @@
   "version": 1,
   "source": "nettiauto",
   "search": {"make":"lexus","model":"is"},
-  "updatedAt": "2026-12-18T18:01:37.890Z",
-  "completeAt": "2026-12-18T18:01:37.890Z",
+  "updatedAt": "2026-12-18T20:01:22.058Z",
+  "completeAt": "2026-12-18T20:01:22.058Z",
   "listings": {
     "15421459": {"title":"3,5, 350 | 3.5L V6 | 318HP | ENKEI 19'' | ALUSTASARJA | RAHOITUS","year":2005,"mileage":129000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"BM Myynti","vin":"1cb406d8924ca740","first":"2026-10-29","last":"2026-12-02","prices":[["2026-10-29",14890],["2026-11-06",13890]]},
     "15579164": {"title":"2,5, IS 300H EXECUTIVE \"SUOMIAUTO\" Hieno, Täydellinen Lexus huoltokirja","year":2014,"mileage":342000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Auto-Ässä","vin":null,"first":"2026-10-29","last":"2026-12-18","prices":[["2026-10-29",14500]]},
@@ -153,6 +153,7 @@
     "16153871": {"title":"2,5, 300h Comfort","year":2015,"mileage":188000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Bilar99 - Vantaa, Tuupakka","vin":"3b4765f521d48e62","first":"2026-12-16","last":"2026-12-18","prices":[["2026-12-16",18900]]},
     "16154077": {"title":"2,5, 300h Sport","year":2016,"mileage":315000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Kauppatalo J.Inkeröinen Oy","vin":null,"first":"2026-12-16","last":"2026-12-18","prices":[["2026-12-16",13490]]},
     "16155969": {"title":"2,0","year":1999,"mileage":366924,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":"b4a96c55b73a347a","first":"2026-12-17","last":"2026-12-17","prices":[["2026-12-17",3200]]},
-    "16157915": {"title":"3,5, 350 aut. Version S / VLAND / P.Kamera ja tutkat / Vakkari / Keyless / Helmiäisväri / Korisarja / Hieno yksilö!","year":2006,"mileage":153000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Vaihto-Ettan Oy","vin":null,"first":"2026-12-18","last":"2026-12-18","prices":[["2026-12-18",13850]]}
+    "16157915": {"title":"3,5, 350 aut. Version S / VLAND / P.Kamera ja tutkat / Vakkari / Keyless / Helmiäisväri / Korisarja / Hieno yksilö!","year":2006,"mileage":153000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Vaihto-Ettan Oy","vin":null,"first":"2026-12-18","last":"2026-12-18","prices":[["2026-12-18",13850]]},
+    "16158147": {"title":"3,5, IS350 VERSION S *Rahoitus myös ilman käsirahaa!*","year":2006,"mileage":171000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Viksu Auto Oy","vin":null,"first":"2026-12-18","last":"2026-12-18","prices":[["2026-12-18",12990]]}
   }
 }
