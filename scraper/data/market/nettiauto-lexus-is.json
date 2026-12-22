@@ -2,8 +2,8 @@
   "version": 1,
   "source": "nettiauto",
   "search": {"make":"lexus","model":"is"},
-  "updatedAt": "2026-12-22T12:01:40.282Z",
-  "completeAt": "2026-12-22T12:01:40.282Z",
+  "updatedAt": "2026-12-22T14:01:30.651Z",
+  "completeAt": "2026-12-22T14:01:30.651Z",
   "listings": {
     "15421459": {"title":"3,5, 350 | 3.5L V6 | 318HP | ENKEI 19'' | ALUSTASARJA | RAHOITUS","year":2005,"mileage":129000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"BM Myynti","vin":"1cb406d8924ca740","first":"2026-10-29","last":"2026-12-02","prices":[["2026-10-29",14890],["2026-11-06",13890]]},
     "15579164": {"title":"2,5, IS 300H EXECUTIVE \"SUOMIAUTO\" Hieno, Täydellinen Lexus huoltokirja","year":2014,"mileage":342000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Auto-Ässä","vin":null,"first":"2026-10-29","last":"2026-12-22","prices":[["2026-10-29",14500]]},
@@ -80,7 +80,7 @@
     "16085662": {"title":"2,5, 300h F Sport","year":2014,"mileage":234000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Oy Autoliike Nystedt Bilaffär Ab, Vaasa","vin":"bd6bd64958ba7a44","first":"2026-11-04","last":"2026-12-22","prices":[["2026-11-04",19980],["2026-11-30",18980],["2026-12-18",18760]]},
     "16085957": {"title":"2,2, 220d","year":2006,"mileage":432654,"fuel":"Diesel","drive":"Takaveto","battery":null,"seller":"Private seller","vin":null,"first":"2026-11-04","last":"2026-11-05","prices":[["2026-11-04",2590]]},
     "16085976": {"title":"3,5, IS 350 **Lohkolämmitin / Mark Levinson / Apple Carplay / Peruutuskamera **","year":2008,"mileage":127000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"SL Automyynti","vin":"414814c82a8fd5de","first":"2026-11-04","last":"2026-12-09","prices":[["2026-11-04",13900],["2026-11-18",13890],["2026-12-08",13790]]},
-    "16087747": {"title":"2,5, 300h Executive","year":2016,"mileage":109000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Bilar99 - Tuusula","vin":"df8e097847a9d660","first":"2026-11-05","last":"2026-12-22","prices":[["2026-11-05",25900],["2026-11-17",25890],["2026-12-04",25790],["2026-12-08",25590],["2026-12-14",25300],["2026-12-18",24790]]},
+    "16087747": {"title":"2,5, 300h Executive","year":2016,"mileage":109000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Bilar99 - Tuusula","vin":"df8e097847a9d660","first":"2026-11-05","last":"2026-12-22","prices":[["2026-11-05",25900],["2026-11-17",25890],["2026-12-04",25790],["2026-12-08",25590],["2026-12-14",25300],["2026-12-18",24790],["2026-12-22",24750]]},
     "16089405": {"title":"2,5","year":2011,"mileage":319000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Rahoitustie","vin":null,"first":"2026-11-05","last":"2026-12-05","prices":[["2026-11-05",11000],["2026-11-12",10800],["2026-11-19",10700],["2026-11-23",10600],["2026-11-26",10500]]},
     "16089428": {"title":"2,0","year":2005,"mileage":240000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":null,"first":"2026-11-05","last":"2026-11-14","prices":[["2026-11-05",5000]]},
     "16089868": {"title":"2,2, 220d","year":2010,"mileage":401000,"fuel":"Diesel","drive":"Takaveto","battery":null,"seller":"Private seller","vin":"37289f2ada57916f","first":"2026-11-06","last":"2026-12-05","prices":[["2026-11-06",4100]]},
@@ -158,6 +158,7 @@
     "16159502": {"title":"2,0","year":1999,"mileage":370000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":"b4a96c55b73a347a","first":"2026-12-20","last":"2026-12-22","prices":[["2026-12-20",4250]]},
     "16159518": {"title":"2,0, Remmiahdettu","year":2004,"mileage":222000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":"fd9f9123240d807d","first":"2026-12-20","last":"2026-12-22","prices":[["2026-12-20",8500]]},
     "16159750": {"title":"2,5, 300h Hybrid A Comfort","year":2018,"mileage":207000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Oy Autoliike Nystedt Bilaffär Ab, Vaasa","vin":"d0e0e9af8c050bb0","first":"2026-12-21","last":"2026-12-22","prices":[["2026-12-21",17900]]},
-    "16160759": {"title":"2,5, 300h Comfort","year":2014,"mileage":175000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Bilar99 - Lahti","vin":"d4b52835f0b120d8","first":"2026-12-21","last":"2026-12-22","prices":[["2026-12-21",18890]]}
+    "16160759": {"title":"2,5, 300h Comfort","year":2014,"mileage":175000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Bilar99 - Lahti","vin":"d4b52835f0b120d8","first":"2026-12-21","last":"2026-12-22","prices":[["2026-12-21",18890]]},
+    "16162199": {"title":"2,5, 250 Luxury aut.","year":2007,"mileage":276000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Lahden Autokauppa Oy","vin":"508b2dfa61473d9b","first":"2026-12-22","last":"2026-12-22","prices":[["2026-12-22",7990]]}
   }
 }
