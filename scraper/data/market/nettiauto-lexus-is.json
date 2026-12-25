@@ -2,8 +2,8 @@
   "version": 1,
   "source": "nettiauto",
   "search": {"make":"lexus","model":"is"},
-  "updatedAt": "2026-12-25T00:01:50.710Z",
-  "completeAt": "2026-12-25T00:01:50.710Z",
+  "updatedAt": "2026-12-25T00:42:08.854Z",
+  "completeAt": "2026-12-25T00:42:08.854Z",
   "listings": {
     "15421459": {"title":"3,5, 350 | 3.5L V6 | 318HP | ENKEI 19'' | ALUSTASARJA | RAHOITUS","year":2005,"mileage":129000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"BM Myynti","vin":"1cb406d8924ca740","first":"2026-10-29","last":"2026-12-02","prices":[["2026-10-29",14890],["2026-11-06",13890]]},
     "15579164": {"title":"2,5, IS 300H EXECUTIVE \"SUOMIAUTO\" Hieno, Täydellinen Lexus huoltokirja","year":2014,"mileage":342000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Auto-Ässä","vin":null,"first":"2026-10-29","last":"2026-12-25","prices":[["2026-10-29",14500]]},
@@ -161,6 +161,7 @@
     "16160759": {"title":"2,5, 300h Comfort","year":2014,"mileage":175000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Bilar99 - Lahti","vin":"d4b52835f0b120d8","first":"2026-12-21","last":"2026-12-25","prices":[["2026-12-21",18890]]},
     "16162199": {"title":"2,5, 250 Luxury aut.","year":2007,"mileage":276000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Lahden Autokauppa Oy","vin":"508b2dfa61473d9b","first":"2026-12-22","last":"2026-12-25","prices":[["2026-12-22",7990]]},
     "16162396": {"title":"2,5, Luxury Package","year":2007,"mileage":288000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":null,"first":"2026-12-22","last":"2026-12-25","prices":[["2026-12-22",5500]]},
-    "16163990": {"title":"2,5, 300h F Sport","year":2013,"mileage":191000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"K-Auto Seinäjoki","vin":"d3e2bb46c4aad35c","first":"2026-12-23","last":"2026-12-25","prices":[["2026-12-23",18700]]}
+    "16163990": {"title":"2,5, 300h F Sport","year":2013,"mileage":191000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"K-Auto Seinäjoki","vin":"d3e2bb46c4aad35c","first":"2026-12-23","last":"2026-12-25","prices":[["2026-12-23",18700]]},
+    "16164643": {"title":"2,0","year":2000,"mileage":390000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":null,"first":"2026-12-25","last":"2026-12-25","prices":[["2026-12-25",4500]]}
   }
 }
