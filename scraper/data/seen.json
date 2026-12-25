@@ -2,8 +2,8 @@
   "version": 3,
   "seeded": true,
   "seededAt": "2026-08-26T15:14:27.845Z",
-  "updatedAt": "2026-12-25T10:01:20.573Z",
-  "runs": 1336,
+  "updatedAt": "2026-12-25T12:01:20.680Z",
+  "runs": 1337,
   "listings": {
     "nettiauto:12959170": {
       "firstSeenAt": "2026-08-26T15:14:26.047Z",
@@ -323,28 +323,6 @@
           "status": "rejected",
           "reasons": [
             "51 900 € over 31 000 €",
-            "no plus package found"
-          ],
-          "announcedAt": null
-        }
-      }
-    },
-    "nettiauto:15732732": {
-      "firstSeenAt": "2026-08-26T15:13:09.926Z",
-      "lastSeenAt": "2026-09-26T11:02:28.524Z",
-      "detailCheckedAt": null,
-      "sourceId": "nettiauto",
-      "url": "https://www.nettiauto.com/polestar/2/15732732",
-      "title": "82 kWh, Long Range Single Motor 82 kWh",
-      "year": 2024,
-      "mileage": 79600,
-      "price": 34470,
-      "seller": "Rinta-Joupin Autoliike, Vaasa",
-      "filters": {
-        "169a334a-aad9-4957-80a9-756f10789a1f": {
-          "status": "rejected",
-          "reasons": [
-            "34 470 € over 31 000 €",
             "no plus package found"
           ],
           "announcedAt": null
@@ -784,28 +762,6 @@
           "reasons": [
             "53 900 € over 31 000 €",
             "no plus package found"
-          ],
-          "announcedAt": null
-        }
-      }
-    },
-    "nettiauto:15773487": {
-      "firstSeenAt": "2026-08-26T15:11:58.784Z",
-      "lastSeenAt": "2026-09-26T11:02:28.513Z",
-      "detailCheckedAt": null,
-      "sourceId": "nettiauto",
-      "url": "https://www.nettiauto.com/polestar/2/15773487",
-      "title": "78 kWh, Launch Edition, 300kW, 78kWh",
-      "year": 2021,
-      "mileage": 122300,
-      "price": 25990,
-      "seller": "J. Rinta-Jouppi Helsinki",
-      "filters": {
-        "169a334a-aad9-4957-80a9-756f10789a1f": {
-          "status": "rejected",
-          "reasons": [
-            "122 300 km over 120 000 km",
-            "plus mentioned but not clearly as a package"
           ],
           "announcedAt": null
         }
@@ -1412,27 +1368,6 @@
         }
       }
     },
-    "nettiauto:15810538": {
-      "firstSeenAt": "2026-08-26T15:14:27.844Z",
-      "lastSeenAt": "2026-09-26T11:02:28.532Z",
-      "detailCheckedAt": null,
-      "sourceId": "nettiauto",
-      "url": "https://www.nettiauto.com/polestar/2/15810538",
-      "title": "82 kWh, Long range Dual motor Performance Plus Pack, 350kW, 82kWh",
-      "year": 2024,
-      "mileage": 38000,
-      "price": 44800,
-      "seller": "K-Auto Lohja",
-      "filters": {
-        "169a334a-aad9-4957-80a9-756f10789a1f": {
-          "status": "rejected",
-          "reasons": [
-            "44 800 € over 31 000 €"
-          ],
-          "announcedAt": null
-        }
-      }
-    },
     "nettiauto:15811856": {
       "firstSeenAt": "2026-08-26T15:13:21.216Z",
       "lastSeenAt": "2026-10-15T05:02:04.725Z",
@@ -1761,27 +1696,6 @@
         }
       }
     },
-    "nettiauto:15826470": {
-      "firstSeenAt": "2026-08-26T15:13:26.409Z",
-      "lastSeenAt": "2026-09-26T11:02:28.524Z",
-      "detailCheckedAt": "2026-09-24T12:54:37.105Z",
-      "sourceId": "nettiauto",
-      "url": "https://www.nettiauto.com/polestar/2/15826470",
-      "title": "78 kWh, Long Range Dual Motor, 300kW, 78kWh / Tähän autoon saatavissa Veho-turva lisäturva! *** Ilmainen kotiinkuljetus",
-      "year": 2022,
-      "mileage": 68000,
-      "price": 34400,
-      "seller": "Veho Vantaanportti",
-      "filters": {
-        "169a334a-aad9-4957-80a9-756f10789a1f": {
-          "status": "rejected",
-          "reasons": [
-            "34 400 € over 31 000 €"
-          ],
-          "announcedAt": "2026-09-24T14:54:27.981Z"
-        }
-      }
-    },
     "nettiauto:15827310": {
       "firstSeenAt": "2026-08-26T15:13:33.454Z",
       "lastSeenAt": "2026-10-10T08:51:39.379Z",
@@ -2076,27 +1990,6 @@
         }
       }
     },
-    "nettiauto:15846150": {
-      "firstSeenAt": "2026-08-26T15:11:58.783Z",
-      "lastSeenAt": "2026-09-26T11:02:25.835Z",
-      "detailCheckedAt": "2026-09-24T16:02:28.492Z",
-      "sourceId": "nettiauto",
-      "url": "https://www.nettiauto.com/polestar/2/15846150",
-      "title": "64 kWh, Standard Range Single Motor, 170kW, 64kWh",
-      "year": 2022,
-      "mileage": 119000,
-      "price": 24880,
-      "seller": "J. Rinta-Jouppi Jyväskylä",
-      "filters": {
-        "169a334a-aad9-4957-80a9-756f10789a1f": {
-          "status": "rejected",
-          "reasons": [
-            "no plus package found"
-          ],
-          "announcedAt": null
-        }
-      }
-    },
     "nettiauto:15849907": {
       "firstSeenAt": "2026-08-26T15:14:27.844Z",
       "lastSeenAt": "2026-10-26T06:01:52.799Z",
@@ -2113,28 +2006,6 @@
           "status": "rejected",
           "reasons": [
             "46 900 € over 31 000 €",
-            "no plus package found"
-          ],
-          "announcedAt": null
-        }
-      }
-    },
-    "nettiauto:15850513": {
-      "firstSeenAt": "2026-08-26T15:14:21.826Z",
-      "lastSeenAt": "2026-09-26T11:02:28.528Z",
-      "detailCheckedAt": null,
-      "sourceId": "nettiauto",
-      "url": "https://www.nettiauto.com/polestar/2/15850513",
-      "title": "82 kWh, Long range Single motor, 220kW, 82kWh",
-      "year": 2024,
-      "mileage": 38000,
-      "price": 40750,
-      "seller": "KymppiPlus Raisio",
-      "filters": {
-        "169a334a-aad9-4957-80a9-756f10789a1f": {
-          "status": "rejected",
-          "reasons": [
-            "40 750 € over 31 000 €",
             "no plus package found"
           ],
           "announcedAt": null
@@ -4737,28 +4608,6 @@
         }
       }
     },
-    "nettiauto:15949689": {
-      "firstSeenAt": "2026-08-27T13:38:07.866Z",
-      "lastSeenAt": "2026-09-26T11:02:28.518Z",
-      "detailCheckedAt": null,
-      "sourceId": "nettiauto",
-      "url": "https://www.nettiauto.com/polestar/2/15949689",
-      "title": "78 kWh, Long Range Dual Motor Performance, 350kW, 78kWh ** Koukku / Pilot&Plus / H&K / 360° / PixelLED / Lasikatto / Keyless **",
-      "year": 2021,
-      "mileage": 128000,
-      "price": 29400,
-      "seller": "Saka Finland Oy Oulu",
-      "filters": {
-        "169a334a-aad9-4957-80a9-756f10789a1f": {
-          "status": "rejected",
-          "reasons": [
-            "128 000 km over 120 000 km",
-            "plus mentioned but not clearly as a package"
-          ],
-          "announcedAt": null
-        }
-      }
-    },
     "nettiauto:15949736": {
       "firstSeenAt": "2026-08-27T13:38:09.462Z",
       "lastSeenAt": "2026-10-26T06:01:52.795Z",
@@ -5753,25 +5602,6 @@
             "no plus package found"
           ],
           "announcedAt": null
-        }
-      }
-    },
-    "nettiauto:15958837": {
-      "firstSeenAt": "2026-09-24T12:53:17.924Z",
-      "lastSeenAt": "2026-09-26T11:02:28.519Z",
-      "detailCheckedAt": "2026-09-24T12:53:17.924Z",
-      "sourceId": "nettiauto",
-      "url": "https://www.nettiauto.com/polestar/2/15958837",
-      "title": "78 kWh, Long Range Single Motor, 170kW, 78kWh",
-      "year": 2023,
-      "mileage": 73600,
-      "price": 30770,
-      "seller": "J. Rinta-Jouppi Helsinki",
-      "filters": {
-        "169a334a-aad9-4957-80a9-756f10789a1f": {
-          "status": "match",
-          "reasons": [],
-          "announcedAt": "2026-09-24T14:54:27.980Z"
         }
       }
     },
@@ -39634,7 +39464,7 @@
     },
     "nettiauto:16054139": {
       "firstSeenAt": "2026-10-29T12:01:15.977Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.390Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16054139",
@@ -39784,7 +39614,7 @@
     },
     "nettiauto:16054730": {
       "firstSeenAt": "2026-10-29T12:01:15.977Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16054730",
@@ -39932,7 +39762,7 @@
     },
     "nettiauto:16041232": {
       "firstSeenAt": "2026-10-29T12:01:15.978Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16041232",
@@ -39982,7 +39812,7 @@
     },
     "nettiauto:16036515": {
       "firstSeenAt": "2026-10-29T12:01:15.978Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16036515",
@@ -40006,7 +39836,7 @@
     },
     "nettiauto:15638611": {
       "firstSeenAt": "2026-10-29T12:01:15.978Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/15638611",
@@ -40031,7 +39861,7 @@
     },
     "nettiauto:15954797": {
       "firstSeenAt": "2026-10-29T12:01:15.978Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.394Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/15954797",
@@ -40056,7 +39886,7 @@
     },
     "nettiauto:15747928": {
       "firstSeenAt": "2026-10-29T12:01:15.978Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/15747928",
@@ -40130,7 +39960,7 @@
     },
     "nettiauto:15909225": {
       "firstSeenAt": "2026-10-29T12:01:15.978Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/15909225",
@@ -40153,7 +39983,7 @@
     },
     "nettiauto:15859603": {
       "firstSeenAt": "2026-10-29T12:01:15.978Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/15859603",
@@ -40223,7 +40053,7 @@
     },
     "nettiauto:15939223": {
       "firstSeenAt": "2026-10-29T12:01:15.978Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.392Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/15939223",
@@ -40247,7 +40077,7 @@
     },
     "nettiauto:15579164": {
       "firstSeenAt": "2026-10-29T12:01:15.978Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.392Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/15579164",
@@ -40271,7 +40101,7 @@
     },
     "nettiauto:16005429": {
       "firstSeenAt": "2026-10-29T12:01:15.978Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16005429",
@@ -40295,7 +40125,7 @@
     },
     "nettiauto:16017241": {
       "firstSeenAt": "2026-10-29T12:01:15.978Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16017241",
@@ -40343,7 +40173,7 @@
     },
     "nettiauto:15917409": {
       "firstSeenAt": "2026-10-29T12:01:15.978Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/15917409",
@@ -40436,7 +40266,7 @@
     },
     "nettiauto:15947659": {
       "firstSeenAt": "2026-10-29T12:01:15.979Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/15947659",
@@ -40459,7 +40289,7 @@
     },
     "nettiauto:15921905": {
       "firstSeenAt": "2026-10-29T12:01:15.979Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/15921905",
@@ -40570,7 +40400,7 @@
     },
     "nettiauto:16051022": {
       "firstSeenAt": "2026-10-29T12:01:19.433Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16051022",
@@ -40612,7 +40442,7 @@
     },
     "nettiauto:16010743": {
       "firstSeenAt": "2026-10-29T12:01:21.052Z",
-      "lastSeenAt": "2026-12-25T10:01:19.262Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": "2026-12-16T00:01:11.318Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16010743",
@@ -40633,7 +40463,7 @@
     },
     "nettiauto:15975280": {
       "firstSeenAt": "2026-10-29T12:01:23.018Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": "2026-12-16T10:01:23.305Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/15975280",
@@ -40654,7 +40484,7 @@
     },
     "nettiauto:16053141": {
       "firstSeenAt": "2026-10-29T12:01:24.233Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": "2026-12-16T10:01:23.999Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16053141",
@@ -40675,7 +40505,7 @@
     },
     "nettiauto:16053585": {
       "firstSeenAt": "2026-10-29T12:01:24.233Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16053585",
@@ -40697,7 +40527,7 @@
     },
     "nettiauto:15964977": {
       "firstSeenAt": "2026-10-29T12:01:25.847Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": "2026-12-22T12:01:40.281Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/15964977",
@@ -40718,7 +40548,7 @@
     },
     "nettiauto:16037577": {
       "firstSeenAt": "2026-10-29T12:01:25.847Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16037577",
@@ -40900,7 +40730,7 @@
     },
     "nettiauto:16078541": {
       "firstSeenAt": "2026-10-30T13:46:33.160Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": "2026-12-22T18:01:36.446Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16078541",
@@ -40921,7 +40751,7 @@
     },
     "nettiauto:16061638": {
       "firstSeenAt": "2026-10-30T16:01:43.332Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16061638",
@@ -41063,7 +40893,7 @@
     },
     "nettiauto:16083365": {
       "firstSeenAt": "2026-11-03T20:01:35.400Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": "2026-12-22T15:57:51.733Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16083365",
@@ -41084,7 +40914,7 @@
     },
     "nettiauto:16085662": {
       "firstSeenAt": "2026-11-04T08:01:15.574Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16085662",
@@ -41156,7 +40986,7 @@
     },
     "nettiauto:16087747": {
       "firstSeenAt": "2026-11-05T08:01:07.926Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": "2026-12-22T14:01:30.649Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16087747",
@@ -41276,7 +41106,7 @@
     },
     "nettiauto:16090595": {
       "firstSeenAt": "2026-11-06T14:01:35.353Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16090595",
@@ -41347,7 +41177,7 @@
     },
     "nettiauto:16093202": {
       "firstSeenAt": "2026-11-08T12:01:24.997Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16093202",
@@ -41515,7 +41345,7 @@
     },
     "nettiauto:16102562": {
       "firstSeenAt": "2026-11-13T10:01:23.057Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16102562",
@@ -41613,7 +41443,7 @@
     },
     "nettiauto:16113055": {
       "firstSeenAt": "2026-11-19T14:01:21.197Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16113055",
@@ -41636,7 +41466,7 @@
     },
     "nettiauto:16112870": {
       "firstSeenAt": "2026-11-19T14:01:23.825Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.394Z",
       "detailCheckedAt": "2026-12-22T20:01:41.108Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16112870",
@@ -41729,7 +41559,7 @@
     },
     "nettiauto:16115288": {
       "firstSeenAt": "2026-11-20T15:40:28.636Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16115288",
@@ -41753,7 +41583,7 @@
     },
     "nettiauto:16115832": {
       "firstSeenAt": "2026-11-20T20:01:16.297Z",
-      "lastSeenAt": "2026-12-25T10:01:19.263Z",
+      "lastSeenAt": "2026-12-25T12:01:19.390Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16115832",
@@ -41778,7 +41608,7 @@
     },
     "nettiauto:16116563": {
       "firstSeenAt": "2026-11-21T14:01:26.046Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": "2026-12-19T18:01:32.839Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16116563",
@@ -41873,7 +41703,7 @@
     },
     "nettiauto:16120660": {
       "firstSeenAt": "2026-11-24T13:34:57.596Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": "2026-12-19T12:01:26.831Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16120660",
@@ -41894,7 +41724,7 @@
     },
     "nettiauto:16122832": {
       "firstSeenAt": "2026-11-25T15:59:55.492Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16122832",
@@ -41916,7 +41746,7 @@
     },
     "nettiauto:16122982": {
       "firstSeenAt": "2026-11-25T15:59:56.858Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": "2026-12-24T12:01:26.933Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16122982",
@@ -42008,7 +41838,7 @@
     },
     "nettiauto:16124788": {
       "firstSeenAt": "2026-11-26T16:01:22.227Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.394Z",
       "detailCheckedAt": "2026-12-24T16:01:26.175Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16124788",
@@ -42077,7 +41907,7 @@
     },
     "nettiauto:16131557": {
       "firstSeenAt": "2026-12-01T14:01:19.023Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16131557",
@@ -42100,7 +41930,7 @@
     },
     "nettiauto:16133066": {
       "firstSeenAt": "2026-12-02T10:01:28.455Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16133066",
@@ -42171,7 +42001,7 @@
     },
     "nettiauto:16133636": {
       "firstSeenAt": "2026-12-02T14:01:26.434Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.394Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16133636",
@@ -42194,7 +42024,7 @@
     },
     "nettiauto:16133929": {
       "firstSeenAt": "2026-12-02T16:01:13.321Z",
-      "lastSeenAt": "2026-12-25T10:01:19.263Z",
+      "lastSeenAt": "2026-12-25T12:01:19.390Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16133929",
@@ -42266,7 +42096,7 @@
     },
     "nettiauto:16136268": {
       "firstSeenAt": "2026-12-03T20:01:41.449Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.390Z",
       "detailCheckedAt": "2026-12-13T10:01:33.117Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16136268",
@@ -42358,7 +42188,7 @@
     },
     "nettiauto:16139215": {
       "firstSeenAt": "2026-12-05T22:01:07.325Z",
-      "lastSeenAt": "2026-12-25T10:01:19.263Z",
+      "lastSeenAt": "2026-12-25T12:01:19.390Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16139215",
@@ -42408,7 +42238,7 @@
     },
     "nettiauto:16143068": {
       "firstSeenAt": "2026-12-08T16:01:10.498Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16143068",
@@ -42455,7 +42285,7 @@
     },
     "nettiauto:16143547": {
       "firstSeenAt": "2026-12-09T06:01:16.708Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16143547",
@@ -42480,7 +42310,7 @@
     },
     "nettiauto:16143866": {
       "firstSeenAt": "2026-12-09T10:01:20.472Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.394Z",
       "detailCheckedAt": "2026-12-23T10:01:24.700Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16143866",
@@ -42547,7 +42377,7 @@
     },
     "nettiauto:16146217": {
       "firstSeenAt": "2026-12-10T14:01:24.615Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16146217",
@@ -42571,7 +42401,7 @@
     },
     "nettiauto:16147892": {
       "firstSeenAt": "2026-12-11T14:01:19.045Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16147892",
@@ -42596,7 +42426,7 @@
     },
     "nettiauto:16148162": {
       "firstSeenAt": "2026-12-11T16:01:17.292Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.394Z",
       "detailCheckedAt": "2026-12-22T08:01:30.444Z",
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16148162",
@@ -42642,7 +42472,7 @@
     },
     "nettiauto:16149757": {
       "firstSeenAt": "2026-12-13T14:01:16.600Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16149757",
@@ -42666,7 +42496,7 @@
     },
     "nettiauto:16150125": {
       "firstSeenAt": "2026-12-13T22:01:07.872Z",
-      "lastSeenAt": "2026-12-25T10:01:19.263Z",
+      "lastSeenAt": "2026-12-25T12:01:19.390Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16150125",
@@ -42691,7 +42521,7 @@
     },
     "nettiauto:16150940": {
       "firstSeenAt": "2026-12-14T14:01:28.095Z",
-      "lastSeenAt": "2026-12-25T10:01:19.263Z",
+      "lastSeenAt": "2026-12-25T12:01:19.390Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16150940",
@@ -42741,7 +42571,7 @@
     },
     "nettiauto:16151332": {
       "firstSeenAt": "2026-12-14T16:01:23.192Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16151332",
@@ -42765,7 +42595,7 @@
     },
     "nettiauto:16151550": {
       "firstSeenAt": "2026-12-14T16:01:23.194Z",
-      "lastSeenAt": "2026-12-25T10:01:19.266Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16151550",
@@ -42810,7 +42640,7 @@
     },
     "nettiauto:16153716": {
       "firstSeenAt": "2026-12-16T10:01:20.708Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.392Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16153716",
@@ -42834,7 +42664,7 @@
     },
     "nettiauto:16153871": {
       "firstSeenAt": "2026-12-16T12:01:29.406Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16153871",
@@ -42856,7 +42686,7 @@
     },
     "nettiauto:16154077": {
       "firstSeenAt": "2026-12-16T14:01:41.197Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.392Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16154077",
@@ -42904,7 +42734,7 @@
     },
     "nettiauto:16157915": {
       "firstSeenAt": "2026-12-18T15:39:40.538Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.392Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16157915",
@@ -42928,7 +42758,7 @@
     },
     "nettiauto:16158147": {
       "firstSeenAt": "2026-12-18T20:01:22.055Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16158147",
@@ -42977,7 +42807,7 @@
     },
     "nettiauto:16159518": {
       "firstSeenAt": "2026-12-20T18:01:37.229Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16159518",
@@ -43002,7 +42832,7 @@
     },
     "nettiauto:16159750": {
       "firstSeenAt": "2026-12-21T09:43:18.180Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16159750",
@@ -43024,7 +42854,7 @@
     },
     "nettiauto:16160759": {
       "firstSeenAt": "2026-12-21T16:01:24.304Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16160759",
@@ -43046,7 +42876,7 @@
     },
     "nettiauto:16162199": {
       "firstSeenAt": "2026-12-22T14:01:28.181Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16162199",
@@ -43070,7 +42900,7 @@
     },
     "nettiauto:16162396": {
       "firstSeenAt": "2026-12-22T15:57:50.521Z",
-      "lastSeenAt": "2026-12-25T10:01:19.264Z",
+      "lastSeenAt": "2026-12-25T12:01:19.391Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16162396",
@@ -43094,7 +42924,7 @@
     },
     "nettiauto:16163990": {
       "firstSeenAt": "2026-12-23T15:19:39.028Z",
-      "lastSeenAt": "2026-12-25T10:01:19.265Z",
+      "lastSeenAt": "2026-12-25T12:01:19.393Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16163990",
@@ -43116,7 +42946,7 @@
     },
     "nettiauto:16164643": {
       "firstSeenAt": "2026-12-25T00:42:08.850Z",
-      "lastSeenAt": "2026-12-25T10:01:19.263Z",
+      "lastSeenAt": "2026-12-25T12:01:19.390Z",
       "detailCheckedAt": null,
       "sourceId": "nettiauto",
       "url": "https://www.nettiauto.com/lexus/is/16164643",
@@ -43157,7 +42987,7 @@
       "firstRunAt": "2026-10-29T12:01:37.629Z",
       "spec": "f84ff0f13dbebf49",
       "name": "Lexus IS 300h Luxury",
-      "lastRunAt": "2026-12-25T10:01:20.571Z"
+      "lastRunAt": "2026-12-25T12:01:20.678Z"
     }
   },
   "tco": {
