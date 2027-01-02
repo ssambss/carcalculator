@@ -2,8 +2,8 @@
   "version": 1,
   "source": "nettiauto",
   "search": {"make":"lexus","model":"is"},
-  "updatedAt": "2027-01-02T10:01:42.660Z",
-  "completeAt": "2027-01-02T10:01:42.660Z",
+  "updatedAt": "2027-01-02T12:01:30.811Z",
+  "completeAt": "2027-01-02T12:01:30.811Z",
   "listings": {
     "15421459": {"title":"3,5, 350 | 3.5L V6 | 318HP | ENKEI 19'' | ALUSTASARJA | RAHOITUS","year":2005,"mileage":129000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"BM Myynti","vin":"1cb406d8924ca740","first":"2026-10-29","last":"2026-12-02","prices":[["2026-10-29",14890],["2026-11-06",13890]]},
     "15579164": {"title":"2,5, IS 300H EXECUTIVE \"SUOMIAUTO\" Hieno, Täydellinen Lexus huoltokirja","year":2014,"mileage":342000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Auto-Ässä","vin":null,"first":"2026-10-29","last":"2027-01-02","prices":[["2026-10-29",14500]]},
@@ -169,6 +169,7 @@
     "16170522": {"title":"3,5, 350","year":2007,"mileage":203520,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":null,"first":"2026-12-30","last":"2027-01-02","prices":[["2026-12-30",11500]]},
     "16171706": {"title":"2,5, 250","year":2006,"mileage":326000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Auto-Suni Imatra","vin":"5c06cbe482ee21bf","first":"2026-12-31","last":"2027-01-02","prices":[["2026-12-31",6900]]},
     "16171880": {"title":"2,5","year":2008,"mileage":355000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":null,"first":"2026-12-31","last":"2027-01-01","prices":[["2026-12-31",3500]]},
-    "16172625": {"title":"2,5, LEXUS IS300H Sedan (AA) 4ov 2494cm3","year":2014,"mileage":330000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Kamux Tampere Lakalaiva","vin":"b41f6c8c1224e15c","first":"2027-01-02","last":"2027-01-02","prices":[["2027-01-02",11990]]}
+    "16172625": {"title":"2,5, LEXUS IS300H Sedan (AA) 4ov 2494cm3","year":2014,"mileage":330000,"fuel":"Hybridi (bensiini/sähkö)","drive":"Takaveto","battery":null,"seller":"Kamux Tampere Lakalaiva","vin":"b41f6c8c1224e15c","first":"2027-01-02","last":"2027-01-02","prices":[["2027-01-02",11990]]},
+    "16172840": {"title":"2,5","year":2006,"mileage":378000,"fuel":"Bensiini","drive":"Takaveto","battery":null,"seller":"Private seller","vin":null,"first":"2027-01-02","last":"2027-01-02","prices":[["2027-01-02",7900]]}
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T10:01:42.660Z",
+  "updatedAt": "2027-01-02T12:01:30.811Z",
   "files": [
     {
       "file": "nettiauto-bmw-320.json",
@@ -20,9 +20,9 @@
         "make": "lexus",
         "model": "is"
       },
-      "listings": 165,
-      "updatedAt": "2027-01-02T10:01:42.660Z",
-      "completeAt": "2027-01-02T10:01:42.660Z"
+      "listings": 166,
+      "updatedAt": "2027-01-02T12:01:30.811Z",
+      "completeAt": "2027-01-02T12:01:30.811Z"
     },
     {
       "file": "nettiauto-polestar-2.json",
